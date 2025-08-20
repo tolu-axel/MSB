@@ -1,0 +1,93 @@
+Welcome to the SchoolWork Assistant MVP, an educational app designed for middle school students (ages 11-14) to assist with schoolwork, projects, and learning reinforcement through weekly tasks, gamification, multiplayer challenges, and moderated chats.
+Project Overview
+
+Purpose: Provide a simple, AI-powered learning assistant with social and gamified features.
+Target Audience: Middle school students (grades 6-8).
+Tech Stack: React Native (Frontend), Node.js (Backend), Firebase (Database).
+
+Getting Started
+Prerequisites
+
+Node.js (v16.x or later)
+npm or yarn
+Firebase account
+React Native CLI
+Android Studio or Xcode (for mobile emulation)
+
+Installation
+
+Clone the Repository
+bashgit clone https://github.com/yourusername/schoolwork-assistant-mvp.git
+cd schoolwork-assistant-mvp
+
+Install Dependencies
+bashnpm install
+# or
+yarn install
+
+Set Up Firebase
+
+Create a Firebase project at console.firebase.google.com.
+Enable Authentication, Realtime Database, and Cloud Functions.
+Download google-services.json (Android) and GoogleService-Info.plist (iOS) and place them in the respective folders.
+Update firebaseConfig in src/config/firebase.js with your credentials.
+
+
+Run the App
+
+Start the Metro bundler:
+bashnpx react-native start
+
+Run on Android:
+bashnpx react-native run-android
+
+Run on iOS:
+bashnpx react-native run-ios
+
+
+
+
+Project Structure
+textschoolwork-assistant-mvp/
+├── src/
+│   ├── components/              # Reusable UI components (e.g., ChatBubble, ChallengeCard)
+│   ├── screens/                # App screens (e.g., Home, Chat, Challenges)
+│   ├── config/                 # Configuration files (e.g., firebase.js)
+│   ├── services/               # API and utility services (e.g., aiService.js, chatModeration.js)
+│   ├── utils/                  # Helper functions (e.g., gamification.js)
+│   ├── App.js                  # Main app entry point
+│   └── index.js                # React Native entry
+├── assets/                     # Images, icons, etc.
+├── android/                    # Android native code
+├── ios/                        # iOS native code
+├── package.json                # Project dependencies
+└── README.md                   # This file
+Key Features
+
+Question-Answering: AI-powered chat for subjects like math and science.
+Project Guidance: Step-by-step project templates.
+Weekly Tasks: Personalized tasks based on weekly queries.
+Gamification: Points, badges, and levels.
+Multiplayer Challenges: Peer-to-peer quizzes.
+Moderated Chat: Text-based chat with AI moderation and parent visibility.
+
+Development Guidelines
+
+Use React Native components with Tailwind CSS for styling.
+Implement Firebase for authentication, real-time database (chats, challenges), and storage.
+Integrate an AI API (e.g., OpenAI) via a custom service in services/aiService.js.
+Ensure COPPA compliance with parental consent flows.
+Add moderation logic in services/chatModeration.js for chat safety.
+
+Contributing
+
+Fork the repository.
+Create a feature branch (git checkout -b feature/new-feature).
+Commit changes (git commit -m 'Add new feature').
+Push to the branch (git push origin feature/new-feature).
+Open a Pull Request.
+
+License
+MIT License - See the LICENSE file for details.
+Contact
+For questions, email yourusername@example.com.
